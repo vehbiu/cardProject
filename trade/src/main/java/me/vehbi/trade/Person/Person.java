@@ -1,17 +1,36 @@
 package me.vehbi.trade.Person;
-
 import me.vehbi.trade.Card.Card;
-
 import java.util.ArrayList;
+
 
 public class Person {
     private final String name;
     private ExpLevel expLevel;
-    private ArrayList<Card> ownedCards;
+    private ArrayList<OwnedCard> ownedCards;
 
-    public Person(String name, ExpLevel expLevel, ArrayList<Card> ownedCads) {
+    public Person(String name, ExpLevel expLevel, ArrayList<OwnedCard> ownedCads) {
         this.name = name;
         this.expLevel = expLevel;
         this.ownedCards = ownedCads;
+    }
+
+    public ArrayList<OwnedCard> getOwnedCards() {
+        return ownedCards;
+    }
+
+    public void setOwnedCards(ArrayList<OwnedCard> ownedCards) {
+        this.ownedCards = ownedCards;
+    }
+
+    public ExpLevel getExpLevel() {
+        return expLevel;
+    }
+
+    public void setExpLevel(ExpLevel expLevel) {
+        this.expLevel = expLevel;
+    }
+
+    public String getName() {
+        return name;
     }
 }
