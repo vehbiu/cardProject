@@ -50,9 +50,6 @@ public class HelloController {
     private void updateSelectedUserData() {
         this.tabPane.getTabs().forEach(tab -> {
             tab.setDisable(tab.getText().equals(this.selectedPerson.getName()));
-//            if (tab.getText() == this.selectedPerson.getName()) {
-//                tab.setDisable(true);
-//            }
         });
     }
 
