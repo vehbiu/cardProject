@@ -13,4 +13,8 @@ public class Card {
         this.price = price;
         this.rarity = rarity;
     }
+
+    public String getName() {
+        return this.name;
+    }
 }

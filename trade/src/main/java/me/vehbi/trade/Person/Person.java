@@ -15,6 +15,7 @@ public class Person {
     }
 
     public ArrayList<OwnedCard> getOwnedCards() {
+        if (ownedCards == null) return new ArrayList<OwnedCard>();
         return ownedCards;
     }
 
@@ -33,4 +34,9 @@ public class Person {
     public String getName() {
         return name;
     }
+
+    public String toString() {
+        return String.format("%s, lvl: %s, %s owned", this.name, this.expLevel, this.getOwnedCards().size());
+    }
+
 }
