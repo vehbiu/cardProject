@@ -14,6 +14,11 @@ public class Card {
         this.rarity = rarity;
     }
 
+    @Override
+    public String toString() {
+        return String.format("%s, %s, %s", this.name, this.rarity.getEnglishRarity(), this.price);
+    }
+
     public String getName() {
         return this.name;
     }
